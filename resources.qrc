@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>fonts/Galmuri11.ttf</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,22 @@
+
+# Build
+build/
+cmake-build-*/
+*.app
+*.o
+model_test
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# IDE
+.idea/
+.vscode/
+
+# Save data
+pets.txt
+pets-original.txt
+pets-recovery-*.txt
+test_pets_original.txt
